@@ -32,6 +32,7 @@ Whether you're looking for different avatar styles, specific integrations, varie
     *   [10. RunwayML](#10-runwayml)
     *   [11. Virbo (by Wondershare)](#11-virbo-by-wondershare)
     *   [12. Yepic AI](#12-yepic-ai)
+    *   [13. Kling AI](#13-kling-ai)
 *   [Feature Comparison Matrix (Conceptual)](#feature-comparison-matrix-conceptual)
 *   [Use Cases Deep Dive](#use-cases-deep-dive)
     *   [Marketing & Sales](#marketing--sales)
@@ -286,6 +287,19 @@ Here's a curated list of prominent players in the AI video generation space, sta
 *   **Strengths:** Includes both standard avatars and photo animation, offers API and Zapier integration.
 *   **Potential Considerations:** Market presence and feature depth compared to the top-tier platforms should be evaluated based on current offerings.
 *   **Ideal Use Cases:** Personalized video messaging, quick video creation using photos, automated video workflows via API/Zapier.
+
+### 13. Kling AI
+
+*   **Website:** [https://kling.ai/](https://kling.ai/)
+*   **Description:** Kling AI is a full-featured generative AI video and image platform offering realistic character motion, lip-synced audio, start/end keyframe control, multi-shot storyboards (Omni-Ref), and programmable agent workflows.
+*   **Key Features:**
+    *   **Multi-Shot & Reference Consistency (`Omni-Ref`):** Maintains consistent characters, products, and environments across multi-shot 5–15s sequences with native audio.
+    *   **Motion Control & Lip Sync:** Transfers body/camera motion from reference clips onto target character images alongside expressive talking performance.
+    *   **4K Image & Video Generation:** Supports high-resolution `text_to_image`, `image_to_image`, `text_to_video`, and `image_to_video`.
+    *   **Agent Skills & Remote OAuth 2.1 MCP:** Ships MIT-licensed [Agent Skills](https://github.com/klingai-tech/skills) and a hosted OAuth 2.1 MCP endpoint (`https://kling.ai/mcp/plugin`) for Claude Code, Cursor, and Codex.
+*   **Strengths:** Strong physical motion realism, reusable character `Elements` library, and zero-key MCP agent integration alongside RunwayML (`#10`).
+*   **Potential Considerations:** Focused primarily on cinematic, commercial, and creative video generation rather than slide-deck corporate training templates.
+*   **Ideal Use Cases:** Product launch videos, UGC/social ads, character-consistent storytelling, and automated AI agent video pipelines.
 
 ---
 
